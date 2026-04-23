@@ -1,0 +1,7 @@
+# Nmap 7.98 scan initiated Thu Apr 23 14:57:36 2026 as: /usr/lib/nmap/nmap -Pn -oN scans/target1/pn-check.txt 10.48.189.178
+Nmap scan report for 10.48.189.178
+Host is up.
+All 1000 scanned ports on 10.48.189.178 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+# Nmap done at Thu Apr 23 15:00:58 2026 -- 1 IP address (1 host up) scanned in 201.90 seconds

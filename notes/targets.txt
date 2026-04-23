@@ -1,0 +1,5 @@
+echo "Traget1: 10.48.189.178" > notes/targets.txt
+
+Target2:
+
+Target3:

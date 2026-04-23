@@ -1,0 +1,7 @@
+# Nmap 7.98 scan initiated Thu Apr 23 16:00:54 2026 as: /usr/lib/nmap/nmap -Pn -p- -T5 --min-rate 5000 --max-retries 1 -oN scans/target1/allports-ultrafast.txt 10.48.189.178
+Nmap scan report for 10.48.189.178
+Host is up.
+All 65535 scanned ports on 10.48.189.178 are in ignored states.
+Not shown: 65535 filtered tcp ports (no-response)
+
+# Nmap done at Thu Apr 23 16:01:21 2026 -- 1 IP address (1 host up) scanned in 27.15 seconds

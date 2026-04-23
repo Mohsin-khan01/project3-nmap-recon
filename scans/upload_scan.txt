@@ -1,0 +1,8 @@
+# Nmap 7.99 scan initiated Thu Apr 23 17:47:17 2026 as: /usr/lib/nmap/nmap --privileged --script http-fileupload-exploiter -p 3333 -oN /home/selenophile/project3-nmap/scans/upload_scan.txt 10.49.155.216
+Nmap scan report for 10.49.155.216
+Host is up (0.070s latency).
+
+PORT     STATE SERVICE
+3333/tcp open  dec-notes
+
+# Nmap done at Thu Apr 23 17:47:18 2026 -- 1 IP address (1 host up) scanned in 0.91 seconds

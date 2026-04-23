@@ -1,0 +1,12 @@
+# Nmap 7.99 scan initiated Thu Apr 23 17:37:39 2026 as: /usr/lib/nmap/nmap --privileged --script smb-vuln* -p 445 -oN /home/selenophile/project3-nmap/scans/smb_scan.txt 10.49.155.216
+Nmap scan report for 10.49.155.216
+Host is up (0.065s latency).
+
+PORT    STATE SERVICE
+445/tcp open  microsoft-ds
+
+Host script results:
+|_smb-vuln-ms10-061: Could not negotiate a connection:SMB: ERROR: Server returned less data than it was supposed to (one or more fields are missing); aborting [9]
+|_smb-vuln-ms10-054: false
+
+# Nmap done at Thu Apr 23 17:37:45 2026 -- 1 IP address (1 host up) scanned in 6.14 seconds
